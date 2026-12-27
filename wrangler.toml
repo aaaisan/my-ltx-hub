@@ -1,0 +1,8 @@
+name = "my-ltx-hub"
+compatibility_date = "2026-11-20"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "LTX_KV"
+id = "367eda61d9064f70bd0619fb0f431b5b"
+# preview_id = "3f268458897b4565a971a6f0d69a3848"
